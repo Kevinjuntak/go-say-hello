@@ -1,5 +1,5 @@
 package go_say_hello
 
-func sayHello() string {
-	return "hello"
+func SayHello() string {
+	return "hello Kevin ganteng"
 }
